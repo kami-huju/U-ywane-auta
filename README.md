@@ -25,9 +25,9 @@ Przycisk „Kup teraz” przekieruje do checkoutu wyłącznie wtedy, gdy `checko
 
 ## Materiały graficzne
 
-- `assets/cover.jpg` — okładka wyodrębniona z dostarczonego PDF.
+- `assets/cover.webp` — okładka wyodrębniona z dostarczonego PDF.
 - `assets/hero-garage.webp` — wygenerowane zdjęcie hero.
-- `assets/sample-spis-tresci.jpg`, `assets/sample-karta-ogloszenia.jpg`, `assets/sample-checklista.jpg` — wybrane strony demonstracyjne z PDF.
+- `assets/sample-spis-tresci.webp`, `assets/sample-karta-ogloszenia.webp`, `assets/sample-checklista.webp` — wybrane strony demonstracyjne z PDF.
 - `assets/favicon.svg` — ikona strony.
 
 Pełny e-book nie znajduje się w projekcie. Publiczne są wyłącznie okładka i wybrane fragmenty demonstracyjne.
